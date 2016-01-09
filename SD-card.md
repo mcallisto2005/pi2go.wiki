@@ -1,3 +1,5 @@
+Use `sudo blkid` to find where the SD card is located
+
 From SD to PC
 
 ```
