@@ -1,0 +1,1 @@
+Pan & Tilt kit: 2 * micro servo [Tower Pro SG92R ](http://www.towerpro.com.tw/product/sg92r-7/)
